@@ -2,6 +2,8 @@
 
 [![Java 17](https://img.shields.io/badge/Java-17-007396?logo=openjdk)](https://openjdk.org/) [![Spring Boot 3.5.3](https://img.shields.io/badge/Spring%20Boot-3.5.3-6DB33F?logo=spring-boot)](https://spring.io/projects/spring-boot) [![Build: Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven)](https://maven.apache.org/) [![Database: MySQL](https://img.shields.io/badge/DB-MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/) [![Auth: JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white)](https://jwt.io/) [![License](https://img.shields.io/badge/License-See%20LICENSE-blue.svg)](LICENSE)
 
+Shomoysheba is a Spring Boot–based user management system built with Java 17 and MySQL. It provides secure JWT-based authentication, role-based access control (ADMIN/USER), and essential user operations like registration, login, profile management, and password reset. The project also includes Spring AOP-powered request logging and follows a clean, modular architecture using Spring Security and JDBC.
+
 ## Overview
 What you get:
 - ✅ User registration and login
