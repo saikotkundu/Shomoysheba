@@ -33,7 +33,7 @@ build/
 .vscode/
 
 ### application resources ###
-application.log
-application.log.2025-07-02.0.gz
+*.log
+*.gz
 application.properties
 
